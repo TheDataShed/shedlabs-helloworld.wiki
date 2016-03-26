@@ -1,13 +1,17 @@
 
-# # # # # Welcome to the DataShed Apache Spark Labs 'Hello-World' docker program!
+# Welcome to the DataShed Labs
 
-![](http://www.thedatashed.co.uk/wp-content/themes/datashed/images/datashed.png)
+## Pre-Labs preparation 
+
+***
 
 Here's what you need to do to get started...
 
-Please ensure HyperV/VMWare is not running on your laptop.
+Please ensure HyperV/VMWare is not running on your laptop, then follow the instructions below
 
-## ## ## ## ## Windows & OS X
+***
+
+## Windows & OS X
 
 	* Download Docker here: https://docs.docker.com/windows/step_one/
 	   I had some issues connecting to the Virtual Box VM via the Docker Quickstart Terminal.
@@ -32,17 +36,17 @@ Please ensure HyperV/VMWare is not running on your laptop.
 
 	See Other Docker Commands below incase you are interested in learning more/having issues.
 
-Linux (Ubuntu)
+## Linux (Ubuntu)
 
-	1) Download Docker here: https://docs.docker.com/engine/installation/linux/ubuntulinux/
+	* Download Docker here: https://docs.docker.com/engine/installation/linux/ubuntulinux/
 
-	2) Sign up for a Docker Hub account here: https://hub.docker.com/
+	* Sign up for a Docker Hub account here: https://hub.docker.com/
 
-	3) Install Git 'apt-get install git' (if not running Ubuntu find install command here: https://git-scm.com/download/linux)
+	* Install Git 'apt-get install git' (if not running Ubuntu find install command here: https://git-scm.com/download/linux)
 
-	4) Clone this repo
+	* Clone this repo
 
-	5) Enter these commands from the root of the project:
+	* Enter these commands from the root of the project:
     
 		docker-compose-up
 
@@ -50,7 +54,7 @@ Linux (Ubuntu)
 	You can find it at the top of the terminal under the image of the Docker whale. OR you can run
 	'docker-machine ip'.
 
-Other Docker Commands
+## Other Docker Commands
 
 	docker ps - see running containers
 
